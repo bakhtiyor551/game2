@@ -1,0 +1,16 @@
+{
+  "name": "street-empire",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Street Empire — Open World Action (Babylon.js + NestJS)",
+  "scripts": {
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run start:dev --prefix server",
+    "build:client": "npm run build --prefix client",
+    "build:server": "npm run build --prefix server",
+    "dev": "npm run dev:client"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+.vite/
+client/dist/
+server/dist/
+*.local
+
+# Large authored assets stay local (copy into client/public/…)
+client/public/maps/*.glb
+client/public/maps/textures/
+client/public/models/npc/*.fbx
+client/public/models/vehicles/*.glb
